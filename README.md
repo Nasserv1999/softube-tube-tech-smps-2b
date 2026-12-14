@@ -69,3 +69,4 @@ It follows your audio interface rate up to 192 kHz, and the internal oversamplin
 Tube-Tech and SMPS are trademarks of their respective owners. Softube Tube Tech Smps 2b is an independent emulation and is not affiliated with or endorsed by the original hardware manufacturer.
 
 <!-- m:5d9a07faa1 -->
+
